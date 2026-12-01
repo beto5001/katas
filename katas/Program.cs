@@ -1,4 +1,4 @@
-﻿using Katas.BirthdayCakeCandles;
+using Katas.BirthdayCakeCandles;
 
 (string Name, Action Run)[] katas =
 {
@@ -11,7 +11,9 @@
     ("Breaking the Records", Katas.BreakingTheRecords.BreakingTheRecordsProgram.Run),
     ("Subarray Division", Katas.SubarrayDivision.SubarrayDivisionProgram.Run),
     ("Divisible Sum Pairs", Katas.DivisibleSumPairs.DivisibleSumPairsProgram.Run),
-    ("Migratory Birds", Katas.MigratoryBirds.MigratoryBirdsProgram.Run)
+    ("Migratory Birds", Katas.MigratoryBirds.MigratoryBirdsProgram.Run),
+    ("Day of the Programmer", Katas.DayOfTheProgrammer.DayOfTheProgrammerProgram.Run),
+    ("Bon Appetit", Katas.BonAppetit.BonAppetitProgram.Run)
 };
 
 while (true)

@@ -31,6 +31,8 @@
     <ProjectReference Include="..\10- Migratory Birds\10- Migratory Birds.csproj" />
     <ProjectReference Include="..\11- Day of the Programmer\11- Day of the Programmer.csproj" />
     <ProjectReference Include="..\12- Bon Appetit\12- Bon Appetit.csproj" />
+    <ProjectReference Include="..\13- Sock Merchant\13- Sock Merchant.csproj" />
+    <ProjectReference Include="..\14- Drawing Book\14- Drawing Book.csproj" />
   </ItemGroup>
 
 </Project>

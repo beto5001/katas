@@ -40,7 +40,7 @@ public static class BonAppetitProgram
             return;
         }
 
-        // TODO: chame BonAppetit(bill, excludedIndex, charged) após implementar a solução.
+        BonAppetit(bill, excludedIndex, charged);
     }
 
     /// <summary>
@@ -50,6 +50,15 @@ public static class BonAppetitProgram
     /// </summary>
     public static void BonAppetit(List<int> bill, int excludedIndex, int charged)
     {
-        // TODO: implemente a resolução do kata.
+        int fairlyCharged = (bill.Sum() - bill[excludedIndex]) / 2;
+
+        if (charged == fairlyCharged)
+        {
+            Console.WriteLine("Bon Appetit");
+        }
+        else
+        {
+            Console.WriteLine(charged - fairlyCharged);
+        }
     }
 }

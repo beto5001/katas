@@ -11,6 +11,8 @@
   <Project Path="10- Migratory Birds/10- Migratory Birds.csproj" />
   <Project Path="11- Day of the Programmer/11- Day of the Programmer.csproj" />
   <Project Path="12- Bon Appetit/12- Bon Appetit.csproj" />
+  <Project Path="13- Sock Merchant/13- Sock Merchant.csproj" />
+  <Project Path="14- Drawing Book/14- Drawing Book.csproj" />
   <Project Path="Katas.Tests/Katas.Tests.csproj" />
   <Project Path="katas/katas.csproj" />
 </Solution>

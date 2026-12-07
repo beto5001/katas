@@ -13,7 +13,9 @@ using Katas.BirthdayCakeCandles;
     ("Divisible Sum Pairs", Katas.DivisibleSumPairs.DivisibleSumPairsProgram.Run),
     ("Migratory Birds", Katas.MigratoryBirds.MigratoryBirdsProgram.Run),
     ("Day of the Programmer", Katas.DayOfTheProgrammer.DayOfTheProgrammerProgram.Run),
-    ("Bon Appetit", Katas.BonAppetit.BonAppetitProgram.Run)
+    ("Bon Appetit", Katas.BonAppetit.BonAppetitProgram.Run),
+    ("Sock Merchant", Katas.SockMerchant.SockMerchantProgram.Run),
+    ("Drawing Book", Katas.DrawingBook.DrawingBookProgram.Run)
 };
 
 while (true)

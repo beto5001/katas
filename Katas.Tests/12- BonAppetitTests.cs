@@ -4,7 +4,7 @@ namespace Katas.Tests;
 
 public class BonAppetitTests
 {
-    [Theory(Skip = "Aguardando a implementação de BonAppetit para a prática do kata.")]
+    [Theory]
     [InlineData(new int[] { 3, 10, 2, 9 }, 1, 12, "5")]
     [InlineData(new int[] { 3, 10, 2, 9 }, 1, 7, "Bon Appetit")]
     [InlineData(new int[] { 4, 2, 6 }, 0, 6, "2")]
@@ -35,9 +35,9 @@ public class BonAppetitTests
     }
 
     [Fact]
-    public void Aceita_entrada_valida_sem_executar_solucao_pendente()
+    public void Aceita_entrada_valida_e_imprime_reembolso()
     {
         string output = ConsoleHelper.Executar("4 1\n3 10 2 9\n12\n", BonAppetitProgram.Run);
-        Assert.EndsWith("Informe o valor pago por Anna: ", output);
+        Assert.EndsWith($"Informe o valor pago por Anna: 5{Environment.NewLine}", output);
     }
 }

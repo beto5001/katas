@@ -30,24 +30,9 @@ public static class DrawingBookProgram
     /// </summary>
     public static int PageCount(int pageCount, int targetPage)
     {
-        int viradasDePagina = 0;
-        int meiuca = pageCount / 2;
+        int viradasPeloInicio = targetPage / 2;
+        int viradasPeloFim = pageCount / 2 - targetPage / 2;
 
-        if (targetPage <= meiuca)
-        {
-            for (int i = 1; i < targetPage; i += 2)
-            {
-                viradasDePagina++;
-            }
-        }
-        else
-        {   
-            for (int i = (pageCount % 2 == 0 ? pageCount : pageCount - 1); i > targetPage; i -= 2)
-            {
-                viradasDePagina++;
-            }
-        }
-
-        return viradasDePagina;
+        return Math.Min(viradasPeloInicio, viradasPeloFim);
     }
 }

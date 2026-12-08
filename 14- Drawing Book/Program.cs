@@ -19,6 +19,8 @@ public static class DrawingBookProgram
             Console.WriteLine("Informe uma página válida dentro do livro.");
             return;
         }
+
+        Console.WriteLine($"Número mínimo de viradas: {PageCount(pageCount, targetPage)}");
     }
 
     /// <summary>
@@ -28,6 +30,24 @@ public static class DrawingBookProgram
     /// </summary>
     public static int PageCount(int pageCount, int targetPage)
     {
-        throw new NotImplementedException();
+        int viradasDePagina = 0;
+        int meiuca = pageCount / 2;
+
+        if (targetPage <= meiuca)
+        {
+            for (int i = 1; i < targetPage; i += 2)
+            {
+                viradasDePagina++;
+            }
+        }
+        else
+        {   
+            for (int i = (pageCount % 2 == 0 ? pageCount : pageCount - 1); i > targetPage; i -= 2)
+            {
+                viradasDePagina++;
+            }
+        }
+
+        return viradasDePagina;
     }
 }

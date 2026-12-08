@@ -4,7 +4,7 @@ namespace Katas.Tests;
 
 public class DrawingBookTests
 {
-    [Theory(Skip = "A solução será implementada durante a prática.")]
+    [Theory]
     [InlineData(6, 2, 1)]
     [InlineData(5, 4, 0)]
     [InlineData(1, 1, 0)]
@@ -19,6 +19,13 @@ public class DrawingBookTests
     public void Conta_o_minimo_de_viradas(int pages, int target, int expected)
     {
         Assert.Equal(expected, DrawingBookProgram.PageCount(pages, target));
+    }
+
+    [Fact]
+    public void Exibe_o_resultado_no_console()
+    {
+        string output = ConsoleHelper.Executar("10\n4\n", DrawingBookProgram.Run);
+        Assert.Contains("Número mínimo de viradas: 2", output);
     }
 
     [Theory]

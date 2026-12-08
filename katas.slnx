@@ -13,6 +13,7 @@
   <Project Path="12- Bon Appetit/12- Bon Appetit.csproj" />
   <Project Path="13- Sock Merchant/13- Sock Merchant.csproj" />
   <Project Path="14- Drawing Book/14- Drawing Book.csproj" />
+  <Project Path="15- Counting Valleys/15- Counting Valleys.csproj" />
   <Project Path="Katas.Tests/Katas.Tests.csproj" />
   <Project Path="katas/katas.csproj" />
 </Solution>

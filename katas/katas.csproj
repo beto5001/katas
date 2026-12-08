@@ -22,6 +22,7 @@
     <ProjectReference Include="..\12- Bon Appetit\12- Bon Appetit.csproj" />
     <ProjectReference Include="..\13- Sock Merchant\13- Sock Merchant.csproj" />
     <ProjectReference Include="..\14- Drawing Book\14- Drawing Book.csproj" />
+    <ProjectReference Include="..\15- Counting Valleys\15- Counting Valleys.csproj" />
   </ItemGroup>
 
 </Project>

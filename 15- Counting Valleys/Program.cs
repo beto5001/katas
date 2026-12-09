@@ -29,6 +29,29 @@ public static class CountingValleysProgram
     /// </summary>
     public static int CountingValleys(int steps, string path)
     {
-        throw new NotImplementedException();
+        bool isUnderSeaLevel = false;
+        int seaLevel = 0;
+        int actualLevel = 0;
+        int valleyCount = 0;
+
+        for (int i = 0; i < steps; i++)
+        {
+            if (path[i] == 'U')
+                actualLevel++;
+            if (path[i] == 'D')
+                actualLevel--;
+
+            if (actualLevel < seaLevel && !isUnderSeaLevel)
+            {
+                valleyCount++;
+                isUnderSeaLevel = true;
+            }
+            else if (actualLevel >= seaLevel)
+            {
+                isUnderSeaLevel = false;
+            }
+        }
+
+        return valleyCount;
     }
 }

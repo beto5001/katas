@@ -35,6 +35,7 @@
     <ProjectReference Include="..\14- Drawing Book\14- Drawing Book.csproj" />
     <ProjectReference Include="..\15- Counting Valleys\15- Counting Valleys.csproj" />
     <ProjectReference Include="..\16- Electronics Shop\16- Electronics Shop.csproj" />
+    <ProjectReference Include="..\17- Cats and a Mouse\17- Cats and a Mouse.csproj" />
   </ItemGroup>
 
 </Project>

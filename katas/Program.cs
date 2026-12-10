@@ -17,7 +17,8 @@ using Katas.BirthdayCakeCandles;
     ("Sock Merchant", Katas.SockMerchant.SockMerchantProgram.Run),
     ("Drawing Book", Katas.DrawingBook.DrawingBookProgram.Run),
     ("Counting Valleys", Katas.CountingValleys.CountingValleysProgram.Run),
-    ("Electronics Shop", Katas.ElectronicsShop.ElectronicsShopProgram.Run)
+    ("Electronics Shop", Katas.ElectronicsShop.ElectronicsShopProgram.Run),
+    ("Cats and a Mouse", Katas.CatsAndAMouse.CatsAndAMouseProgram.Run)
 };
 
 while (true)

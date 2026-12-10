@@ -4,7 +4,7 @@ namespace Katas.Tests;
 
 public class CountingValleysTests
 {
-    [Theory(Skip = "A solução será implementada durante a prática.")]
+    [Theory]
     [InlineData(8, "UDDDUDUU", 1)]
     [InlineData(2, "DU", 1)]
     [InlineData(2, "UD", 0)]
@@ -40,6 +40,6 @@ public class CountingValleysTests
     public void Aceita_caminho_valido()
     {
         string output = ConsoleHelper.Executar("8\nUDDDUDUU\n", CountingValleysProgram.Run);
-        Assert.DoesNotContain("Informe um caminho com", output);
+        Assert.Contains("Quantidade de vales: 1", output);
     }
 }

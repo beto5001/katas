@@ -15,6 +15,7 @@
   <Project Path="14- Drawing Book/14- Drawing Book.csproj" />
   <Project Path="15- Counting Valleys/15- Counting Valleys.csproj" />
   <Project Path="16- Electronics Shop/16- Electronics Shop.csproj" />
+  <Project Path="17- Cats and a Mouse/17- Cats and a Mouse.csproj" />
   <Project Path="Katas.Tests/Katas.Tests.csproj" />
   <Project Path="katas/katas.csproj" />
 </Solution>

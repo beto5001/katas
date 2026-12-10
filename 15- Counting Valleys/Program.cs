@@ -20,6 +20,8 @@ public static class CountingValleysProgram
             Console.WriteLine("Informe um caminho com a quantidade de passos indicada, usando apenas U e D.");
             return;
         }
+
+        Console.WriteLine($"Quantidade de vales: {CountingValleys(steps, path)}");
     }
 
     /// <summary>

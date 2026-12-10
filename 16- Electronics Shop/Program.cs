@@ -44,6 +44,19 @@ public static class ElectronicsShopProgram
     /// </summary>
     public static int GetMoneySpent(int[] keyboards, int[] drives, int budget)
     {
-        throw new NotImplementedException();
+        int maxSpent = -1;
+
+        foreach (int keyboard in keyboards.OrderByDescending(k => k))
+        {
+            foreach (int drive in drives.OrderBy(d => d))
+            {
+                int totalCost = drive + keyboard;
+
+                if (totalCost <= budget && totalCost > maxSpent)
+                    maxSpent = totalCost;
+            }
+        }
+
+        return maxSpent;
     }
 }

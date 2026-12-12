@@ -4,7 +4,7 @@ namespace Katas.Tests;
 
 public class ElectronicsShopTests
 {
-    [Theory(Skip = "A solução será implementada durante a prática.")]
+    [Theory]
     [InlineData(new int[] { 3, 1 }, new int[] { 5, 2, 8 }, 10, 9)]
     [InlineData(new int[] { 4 }, new int[] { 5 }, 5, -1)]
     [InlineData(new int[] { 4 }, new int[] { 5 }, 9, 9)]
@@ -13,7 +13,7 @@ public class ElectronicsShopTests
     [InlineData(new int[] { 8, 3 }, new int[] { 7, 2 }, 10, 10)]
     [InlineData(new int[] { 9, 8 }, new int[] { 9, 8 }, 10, -1)]
     [InlineData(new int[] { 2, 2 }, new int[] { 3, 3 }, 5, 5)]
-    [InlineData(new int[] { 5, 1 }, new int[] { 4, 2 }, 6, 6)]
+    [InlineData(new int[] { 5, 1 }, new int[] { 4, 2 }, 6, 5)]
     [InlineData(new int[] { 1, 10 }, new int[] { 1, 10 }, 11, 11)]
     public void Encontra_maior_gasto(int[] keyboards, int[] drives, int budget, int expected)
     {

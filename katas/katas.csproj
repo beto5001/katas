@@ -25,6 +25,7 @@
     <ProjectReference Include="..\15- Counting Valleys\15- Counting Valleys.csproj" />
     <ProjectReference Include="..\16- Electronics Shop\16- Electronics Shop.csproj" />
     <ProjectReference Include="..\17- Cats and a Mouse\17- Cats and a Mouse.csproj" />
+    <ProjectReference Include="..\18- Forming a Magic Square\18- Forming a Magic Square.csproj" />
   </ItemGroup>
 
 </Project>

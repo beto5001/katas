@@ -4,7 +4,7 @@ namespace Katas.Tests;
 
 public class CatsAndAMouseTests
 {
-    [Theory(Skip = "A solução será implementada durante a prática.")]
+    [Theory]
     [InlineData(1, 2, 3, "Cat B")]
     [InlineData(1, 3, 2, "Mouse C")]
     [InlineData(2, 1, 3, "Cat A")]

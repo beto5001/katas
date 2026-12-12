@@ -23,6 +23,12 @@ public static class CatsAndAMouseProgram
                 Console.WriteLine("Informe três posições inteiras.");
                 return;
             }
+
+            int catA = int.Parse(parts[0]);
+            int catB = int.Parse(parts[1]);
+            int mouse = int.Parse(parts[2]);
+
+            Console.WriteLine(CatsAndAMouseProgram.CatAndMouse(catA, catB, mouse));
         }
     }
 
@@ -30,8 +36,14 @@ public static class CatsAndAMouseProgram
     /// Retorna "Cat A", "Cat B" ou "Mouse C" conforme quem chega primeiro ao rato.
     /// Enunciado: https://www.hackerrank.com/challenges/cats-and-a-mouse/problem
     /// </summary>
-    public static string CatAndMouse(int x, int y, int z)
+    public static string CatAndMouse(int catA, int catB, int mouse)
     {
-        throw new NotImplementedException();
+        int catAToMouse = Math.Abs(catA - mouse);
+        int catBToMouse = Math.Abs(catB - mouse);
+
+        if (catAToMouse == catBToMouse)
+            return "Mouse C";
+
+        return catAToMouse < catBToMouse ? "Cat A" : "Cat B";
     }
 }

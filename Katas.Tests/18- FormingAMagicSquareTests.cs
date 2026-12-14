@@ -4,7 +4,7 @@ namespace Katas.Tests;
 
 public class FormingAMagicSquareTests
 {
-    [Theory(Skip = "A solução será implementada durante a prática.")]
+    [Theory]
     [InlineData("4 9 2 3 5 7 8 1 5", 1)]
     [InlineData("4 8 2 4 5 7 6 1 6", 4)]
     [InlineData("5 3 4 1 5 8 6 4 2", 7)]
@@ -41,5 +41,6 @@ public class FormingAMagicSquareTests
     {
         string output = ConsoleHelper.Executar("4 9 2\n3 5 7\n8 1 5\n", FormingAMagicSquareProgram.Run);
         Assert.DoesNotContain("Informe três inteiros entre 1 e 9", output);
+        Assert.EndsWith("1", output.TrimEnd());
     }
 }

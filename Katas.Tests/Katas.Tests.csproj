@@ -38,6 +38,7 @@
     <ProjectReference Include="..\17- Cats and a Mouse\17- Cats and a Mouse.csproj" />
     <ProjectReference Include="..\18- Forming a Magic Square\18- Forming a Magic Square.csproj" />
     <ProjectReference Include="..\19- Picking Numbers\19- Picking Numbers.csproj" />
+    <ProjectReference Include="..\20- Climbing the Leaderboard\20- Climbing the Leaderboard.csproj" />
   </ItemGroup>
 
 </Project>

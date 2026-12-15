@@ -32,7 +32,9 @@ public static class PickingNumbersProgram
             return;
         }
 
-        // Chame PickingNumbers e exiba o resultado após implementar a função.
+        int result = PickingNumbers(numbers);
+
+        Console.WriteLine("O tamanho da maior seleção é: {0}", result);
     }
 
     /// <summary>
@@ -41,6 +43,23 @@ public static class PickingNumbersProgram
     /// </summary>
     public static int PickingNumbers(List<int> a)
     {
-        throw new NotImplementedException();
+        int maxCount = 0;
+        Dictionary<int, int> frequencia = [];
+
+        foreach (int numero in a)
+        {
+            if (frequencia.TryGetValue(numero, out int value1))
+                frequencia[numero] = ++value1;
+            else
+                frequencia[numero] = 1;
+        }
+
+        foreach (KeyValuePair<int, int> chaveValor in frequencia)
+        {
+            int count = chaveValor.Value + frequencia.GetValueOrDefault(chaveValor.Key + 1);
+            maxCount = Math.Max(maxCount, count);
+        }
+
+        return maxCount; 
     }
 }

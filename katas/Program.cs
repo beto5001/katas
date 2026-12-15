@@ -20,7 +20,8 @@ using Katas.BirthdayCakeCandles;
     ("Electronics Shop", Katas.ElectronicsShop.ElectronicsShopProgram.Run),
     ("Cats and a Mouse", Katas.CatsAndAMouse.CatsAndAMouseProgram.Run),
     ("Forming a Magic Square", Katas.FormingAMagicSquare.FormingAMagicSquareProgram.Run),
-    ("Picking Numbers", Katas.PickingNumbers.PickingNumbersProgram.Run)
+    ("Picking Numbers", Katas.PickingNumbers.PickingNumbersProgram.Run),
+    ("Climbing the Leaderboard", Katas.ClimbingTheLeaderboard.ClimbingTheLeaderboardProgram.Run)
 };
 
 while (true)

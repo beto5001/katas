@@ -4,7 +4,7 @@ namespace Katas.Tests;
 
 public class ClimbingTheLeaderboardTests
 {
-    [Theory(Skip = "A função ClimbingLeaderboard ainda será implementada no kata.")]
+    [Theory]
     [InlineData("100 100 50 40 40 20 10", "5 25 50 120", "6 4 2 1")]
     [InlineData("100 90 90 80 75 60", "50 65 77 90 102", "6 5 4 2 1")]
     [InlineData("100 90 90 80", "70 80 105", "4 3 1")]
@@ -60,5 +60,12 @@ public class ClimbingTheLeaderboardTests
         Assert.DoesNotContain("Informe uma quantidade entre", output);
         Assert.DoesNotContain("ordem crescente.", output);
         Assert.DoesNotContain("ordem decrescente.", output);
+    }
+
+    [Fact]
+    public void Exibe_as_classificacoes_no_console()
+    {
+        string output = ConsoleHelper.Executar("1\n100\n2\n100 101\n", ClimbingTheLeaderboardProgram.Run);
+        Assert.EndsWith($"1{Environment.NewLine}1{Environment.NewLine}", output);
     }
 }

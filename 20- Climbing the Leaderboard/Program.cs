@@ -36,7 +36,8 @@ public static class ClimbingTheLeaderboardProgram
             return;
         }
 
-        // Chame ClimbingLeaderboard e exiba o resultado após implementar a função.
+        List<int> positions = ClimbingLeaderboard(ranked, player);
+        Console.WriteLine(string.Join(Environment.NewLine, positions));
     }
 
     private static bool TryReadScores(int count, out List<int> scores)
@@ -60,6 +61,38 @@ public static class ClimbingTheLeaderboardProgram
     /// </summary>
     public static List<int> ClimbingLeaderboard(List<int> ranked, List<int> player)
     {
-        throw new NotImplementedException();
+        return GetRanks(ranked, player).ToList();
+    }
+
+    private static IEnumerable<int> GetRanks(List<int> ranked, List<int> player)
+    {
+        List<int> distinctRanked = ranked.Distinct().ToList();
+        int index = distinctRanked.Count - 1;
+
+        foreach (int score in player)
+        {
+            while (index >= 0 && distinctRanked[index] <= score)
+                index--;
+
+            yield return index + 2;
+        }
+    }
+    public static List<int> ClimbingLeaderboardPrimeiraSolucao(List<int> ranked, List<int> player)
+    {
+        List<int> positionsPerRound = [];
+
+        foreach (int points in player)
+        {
+            int position = ranked.IndexOf(points);
+
+            if (position == -1)
+            {
+                ranked.Add(points);
+                ranked.Sort((a, b) => b.CompareTo(a));
+                position = ranked.IndexOf(points);
+            }
+        }
+
+        return positionsPerRound;
     }
 }

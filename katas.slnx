@@ -19,6 +19,7 @@
   <Project Path="18- Forming a Magic Square/18- Forming a Magic Square.csproj" />
   <Project Path="19- Picking Numbers/19- Picking Numbers.csproj" />
   <Project Path="20- Climbing the Leaderboard/20- Climbing the Leaderboard.csproj" />
+  <Project Path="21- The Hurdle Race/21- The Hurdle Race.csproj" />
   <Project Path="Katas.Tests/Katas.Tests.csproj" />
   <Project Path="katas/katas.csproj" />
 </Solution>
